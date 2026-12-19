@@ -1,5 +1,7 @@
 # AI Content Watermark & Provenance Labeler
 
+[![CI](https://github.com/nazaa-arch/ai-content-watermark-labeler/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/ai-content-watermark-labeler/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Middleware & CLI embedding cryptographic provenance metadata, visible disclosure notices, and steganographic watermarks aligned with Komdigi AI content transparency guidelines (`Komdigi-AI-Label-v1`).
 
 ## Purpose
