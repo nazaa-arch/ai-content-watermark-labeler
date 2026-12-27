@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-content-watermark-labeler"
-version = "0.1.0"
+version = "1.0.0"
 description = "Middleware & CLI embedding provenance metadata and AI-generated content labels aligned with Komdigi guidelines."
 readme = "README.md"
 license = { file = "LICENSE" }

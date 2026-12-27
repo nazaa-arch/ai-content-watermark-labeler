@@ -1,6 +1,6 @@
 {
   "name": "ai-content-watermark-labeler",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Komdigi-aligned AI Content Watermark & Provenance Labeler (Next.js + TypeScript starter)",
   "scripts": {
